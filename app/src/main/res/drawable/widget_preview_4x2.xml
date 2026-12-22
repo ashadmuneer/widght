@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="250dp"
+    android:height="120dp"
+    android:viewportWidth="250"
+    android:viewportHeight="120">
+    <path
+        android:fillColor="#F5F3EB"
+        android:strokeColor="#18181B"
+        android:strokeWidth="2"
+        android:pathData="M20,6 H230 A14,14 0 0,1 244,20 V100 A14,14 0 0,1 230,114 H20 A14,14 0 0,1 6,100 V20 A14,14 0 0,1 20,6 Z" />
+    <!-- Stickman head -->
+    <path
+        android:fillColor="#F5F3EB"
+        android:strokeColor="#18181B"
+        android:strokeWidth="3"
+        android:pathData="M56,28 A14,14 0 1,0 56,56 A14,14 0 1,0 56,28 Z" />
+    <!-- Body & limbs -->
+    <path
+        android:strokeColor="#18181B"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M56,56 L56,82 M56,64 L40,74 M56,64 L74,56 M56,82 L44,102 M56,82 L68,102" />
+    <!-- Speech bubble -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#18181B"
+        android:strokeWidth="2"
+        android:pathData="M104,24 H218 A12,12 0 0,1 230,36 V60 A12,12 0 0,1 218,72 H104 A12,12 0 0,1 92,60 V36 A12,12 0 0,1 104,24 Z" />
+</vector>
